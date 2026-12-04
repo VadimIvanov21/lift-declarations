@@ -1,0 +1,19 @@
+# Настоящие данные не публикуются (коммерческие выгрузки + персональные данные).
+# В raw/ при демо-прогоне лежат выдуманные файлы — их тоже не храним, они создаются скриптом.
+raw/*
+interim/*
+out/*
+!raw/README.md
+!interim/.gitkeep
+!out/.gitkeep
+
+# демо-реестр создаётся demo/make_demo_data.py
+demo/*.parquet
+
+# ключ доступа к реестру
+token.txt
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+~$*
